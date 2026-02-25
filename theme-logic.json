@@ -1,0 +1,95 @@
+{
+  "brand": {
+    "primary": "#1c6635",
+    "secondary": "#309346",
+    "dark": "#2a3a2f",
+    "neutral": "#99a6a3",
+    "light": "#e8f0eb"
+  },
+  "semantic": {
+    "success": {
+      "base": "#10b981",
+      "dark": "#059669",
+      "light": "#d1fae5",
+      "bg": "#ecfdf5"
+    },
+    "error": {
+      "base": "#ef4444",
+      "dark": "#dc2626",
+      "light": "#fecaca",
+      "bg": "#fee2e2"
+    },
+    "warning": {
+      "base": "#f59e0b",
+      "dark": "#b45309",
+      "light": "#fbbf24",
+      "bg": "#fef3c7"
+    },
+    "info": {
+      "base": "#3b82f6",
+      "dark": "#1e40af",
+      "light": "#93c5fd",
+      "bg": "#dbeafe"
+    }
+  },
+  "text": {
+    "primary": "#1e293b",
+    "secondary": "#475569",
+    "muted": "#6b7280",
+    "placeholder": "#9ca3af",
+    "inverse": "#ffffff"
+  },
+  "background": {
+    "page": "#ffffff",
+    "card": "#ffffff",
+    "muted": "#f3f4f6",
+    "subtle": "#f1f5f9"
+  },
+  "border": {
+    "default": "#e8f0eb",
+    "muted": "#e5e7eb",
+    "strong": "#d1d5db"
+  },
+  "gradients": {
+    "primary": "from-[#1c6635] to-[#309346]",
+    "dark": "from-[#2a3a2f] to-[#1c6635]",
+    "light": "from-[#e8f0eb] to-[#ffffff]"
+  },
+  "statusBadges": {
+    "pending": { "bg": "#f3f4f6", "text": "#374151" },
+    "sent": { "bg": "#dbeafe", "text": "#1e40af" },
+    "delivered": { "bg": "#d1fae5", "text": "#047857" },
+    "read": { "bg": "#d1fae5", "text": "#047857" },
+    "failed": { "bg": "#fee2e2", "text": "#b91c1c" },
+    "tbc": { "bg": "#fef3c7", "text": "#92400e" },
+    "noPhone": { "bg": "#fee2e2", "text": "#b91c1c" }
+  },
+  "fonts": {
+    "family": {
+      "sans": "system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif",
+      "mono": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace"
+    },
+    "size": {
+      "xs": "0.75rem",
+      "sm": "0.875rem",
+      "base": "1rem",
+      "lg": "1.125rem",
+      "xl": "1.25rem",
+      "2xl": "1.5rem",
+      "3xl": "1.875rem"
+    },
+    "weight": {
+      "normal": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700
+    }
+  },
+  "BrandColors": {
+    "green": "#309346",
+    "darkGreyGreen": "#2a3a2f",
+    "grey": "#99a6a3",
+    "darkGreen": "#1c6635",
+    "white": "#ffffff"
+  }
+}
